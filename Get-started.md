@@ -3,10 +3,14 @@
 * 已安装 Docker && Docker-compose 
 
 ### 镜像名解释 && TAG 说明
+| image name | description |
+| --- | --- |
+| beidou-server-all:<version> | 带有版本号的稳定版 |
+| beidou-server:nightly | 每日构建的尝鲜版(后端) |
+| beidou-ui:nightly     | 每日构建的尝鲜版(前端) |
 
-`beidou-server-all:<version>` 为带有版本号的稳定版
+**稳定版包括了前端和后端， 尝鲜版需要同时启动前端和后端容器**
 
-`beidou-server:nightly` , `beidou-ui:nightly` 是每日五点基于最新代码构建的尝鲜版，前后端分开打包，需要一起安装，推荐使用 `docker-compose`
 
 关于尝鲜版的一些派生:
 
@@ -94,7 +98,7 @@ sudo docker compose -f docker-compose-nightly.yml logs --tail 500
 # beidou-server-nightly/wz
 # beidou-server-nightly/wz-zh-CN
 ```
-
+### 很多人会出现的问题
 **选人后出现断开连接问题** 请查看 [常见问题/陷阱](/BeiDouMS/BeiDou-docker/wiki/Common-pitfalls)
 
 
