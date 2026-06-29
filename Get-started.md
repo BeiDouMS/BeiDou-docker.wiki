@@ -95,6 +95,6 @@ sudo docker compose -f docker-compose-nightly.yml logs --tail 500
 # beidou-server-nightly/wz-zh-CN
 ```
 
-**选人后出现断开连接问题** 请查看 [常见问题/陷阱](../Common-pitfalls)
+**选人后出现断开连接问题** 请查看 [常见问题/陷阱](/BeiDouMS/BeiDou-docker/wiki/Common-pitfalls)
 
 
