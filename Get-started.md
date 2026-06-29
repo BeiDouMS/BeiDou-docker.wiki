@@ -1,8 +1,8 @@
 
-### 先决条件
+# 先决条件
 * 已安装 Docker && Docker-compose 
 
-### 镜像名解释 && TAG 说明
+# 镜像名解释 && TAG 说明
 | image name | description |
 | --- | --- |
 | beidou-server-all:<version> | 带有版本号的稳定版 |
@@ -21,7 +21,7 @@
 | openj9          | x86_64       | nightly-openj9            |
 | openj9          | arm64        | nightly-openj9            |
 
-### 示例
+# 示例
 
 使用稳定版
 
@@ -98,7 +98,7 @@ sudo docker compose -f docker-compose-nightly.yml logs --tail 500
 # beidou-server-nightly/wz
 # beidou-server-nightly/wz-zh-CN
 ```
-### 很多人会出现的问题
+## 很多人会出现的问题
 **选人后出现断开连接问题** 请查看 [常见问题/陷阱](/BeiDouMS/BeiDou-docker/wiki/Common-pitfalls)
 
 
