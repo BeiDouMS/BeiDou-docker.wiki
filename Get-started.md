@@ -2,6 +2,21 @@
 ### 先决条件
 * 已安装 Docker && Docker-compose 
 
+### 镜像名解释 && TAG 说明
+
+`beidou-server-all:<version>` 为带有版本号的稳定版
+
+`beidou-server:nightly` , `beidou-ui:nightly` 是每日五点基于最新代码构建的尝鲜版，前后端分开打包，需要一起安装，推荐使用 `docker-compose`
+
+关于尝鲜版的一些派生:
+
+| runtime image   | architecture | tag                       |
+| --------------- | ------------ | ------------------------- |
+| temurin         | x86_64       | nightly, nightly-temurin  |
+| temurin         | arm64        | nightly, nightly-temurin  |
+| openj9          | x86_64       | nightly-openj9            |
+| openj9          | arm64        | nightly-openj9            |
+
 ### 示例
 
 使用稳定版
