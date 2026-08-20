@@ -101,5 +101,5 @@ sudo docker compose -f docker-compose-nightly.yml logs --tail 500
 ## 很多人会出现的问题
 **选人后出现断开连接问题** 请查看 [常见问题/陷阱](/BeiDouMS/BeiDou-docker/wiki/Common-pitfalls)
 
-## 关于k8s部署
+# 关于k8s部署
 项目目录下 k8s/lb 有社区提供的方案供参考
