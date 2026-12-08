@@ -5,7 +5,7 @@
 # 镜像名解释 && TAG 说明
 | image name | description |
 | --- | --- |
-| beidou-server-all:\<version> | 带有版本号的稳定版 |
+| beidou-server-all:\<version> | 带有版本号的稳定版(前端+后端，构建自主仓库release) |
 | beidou-server:nightly | 每日构建的尝鲜版(后端) |
 | beidou-ui:nightly     | 每日构建的尝鲜版(前端) |
 
